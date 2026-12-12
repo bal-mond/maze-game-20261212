@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper's Hedge — a maze of five gardens</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1410; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+          background: radial-gradient(120% 120% at 50% 0%, #17352a 0%, #0a1410 62%); }
+  #game { display: block; touch-action: none; border-radius: 10px;
+          box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,214,140,.18); }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden;
+            clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"
+    aria-label="The Lantern Keeper's Hedge: explore five hedge mazes, find the golden keys, fill in your map, and reach the marked exit gate before the moth wardens catch you"></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
