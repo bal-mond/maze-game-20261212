@@ -1,5 +1,7 @@
 # The Lantern Keeper's Hedge
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
 ![rank](https://make.fun/badge/best-maze-game-20261212-1200/bal-mond/maze-game-20261212/rank.svg)
 ![reward](https://make.fun/badge/best-maze-game-20261212-1200/bal-mond/maze-game-20261212/reward.svg)
 
